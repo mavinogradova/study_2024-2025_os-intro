@@ -305,22 +305,17 @@ header-includes:
 :::
 ::::::::::::::
 
-## Vagrantfile (сервер)
+## Vagrantfile (сервер) + (клиент)
 
 :::::::::::::: {.columns align=center}
-::: {.column width="70%"}
+::: {.column width="45%"}
 
-![Добавление скрипта для сервера в Vagrantfile](/home/mavinogradova/skreens/lbA13/26.png){#fig:026 width=70%}
+![Добавление скрипта для сервера в Vagrantfile](/home/mavinogradova/skreens/lbA13/26.png){#fig:026 width=100%}
 
 :::
-::::::::::::::
+::: {.column width="45%"}
 
-## Vagrantfile (клиент)
-
-:::::::::::::: {.columns align=center}
-::: {.column width="70%"}
-
-![Добавление скрипта для клиента в Vagrantfile](/home/mavinogradova/skreens/lbA13/27.png){#fig:027 width=70%}
+![Добавление скрипта для клиента в Vagrantfile](/home/mavinogradova/skreens/lbA13/27.png){#fig:027 width=100%}
 
 :::
 ::::::::::::::
